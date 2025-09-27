@@ -1,0 +1,41 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    background-color: #ffc107;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #6c757d;
+}
+
+.hero-section {
+    background-image: url('https://via.placeholder.com/1500x500?text=PawSeja+-+Toko+Hewan+Kesayangan');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero-text {
+    text-align: center;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #ffc107;
+    color: #6c757d;
+    padding: 15px 0;
+    text-align: center;
+}
