@@ -1,96 +1,64 @@
-# 🐾 Pawseja — Sistem Manajemen Hewan Peliharaan
+# 🐾 Pelayanan Hewan Pawseja
 
-Aplikasi web berbasis PHP untuk mengelola data hewan peliharaan, booking layanan, pengingat jadwal, dan riwayat perawatan.
+**PawSeja** adalah platform layanan hewan yang dirancang untuk mempermudah pemilik hewan dalam mendapatkan informasi, perawatan, dan produk terkait hewan peliharaan. Website ini dibuat dengan tampilan sederhana namun interaktif agar mudah digunakan.
 
 ---
 
-## 🚀 Cara Instalasi
+## 🚀 Fitur Utama
 
-### 1. Persyaratan
-- PHP 7.4 atau lebih baru
-- MySQL / MariaDB
-- Web server: Apache / XAMPP / WAMP / Laragon
+* 🐶 **Layanan Hewan**: Informasi perawatan dan layanan untuk hewan peliharaan.
+* 🛒 **Produk**: Katalog produk kebutuhan hewan (makanan, aksesoris, dll).
+* 📦 **Stok Produk**: Menampilkan jumlah stok produk secara real-time.
+* 👤 **Profil Pengguna**: Menyimpan data pengguna dan histori layanan.
+* 📱 **Tampilan Responsif**: Bisa diakses dari desktop maupun mobile.
 
-### 2. Setup Database
-1. Buka **phpMyAdmin** atau MySQL CLI
-2. Jalankan file `pawseja_db.sql`:
-   ```sql
-   SOURCE /path/to/pawseja/pawseja_db.sql;
+---
+
+## 🛠️ Teknologi yang Digunakan
+
+* **Frontend**: HTML, CSS (Bootstrap)
+* **Backend**: PHP
+* **Database**: MySQL
+* **Version Control**: Git & GitHub
+
+---
+
+## 📂 Struktur Direktori
+
+```
+PAWSEJA/
+│── index.html
+│── about.html
+│── services.html
+│── products.html
+│── contact.html
+│── assets/
+│    ├── css/
+│    ├── js/
+│    └── images/
+│── backend/
+│    ├── config.php
+│    ├── db.php
+│    └── ...
+```
+
+---
+
+## ⚡ Cara Menjalankan
+
+1. Clone repository ini:
+
+   ```bash
+   git clone https://github.com/KurulShelly/Pelayanan-Hewan-Pawseja.git
    ```
-   Atau import via phpMyAdmin → Import → pilih `pawseja_db.sql`
+2. Masuk ke folder project:
 
-### 3. Konfigurasi Koneksi
-Edit file `koneksi.php`:
-```php
-define('DB_HOST', 'localhost');   // host database
-define('DB_USER', 'root');        // username MySQL
-define('DB_PASS', '');            // password MySQL
-define('DB_NAME', 'pawseja_db'); // nama database
-```
+   ```bash
+   cd Pelayanan-Hewan-Pawseja
+   ```
+3. Jalankan project di local server (misalnya menggunakan **XAMPP** atau **Laragon**).
+4. Akses di browser:
 
-### 4. Jalankan Aplikasi
-Letakkan folder `pawseja/` di dalam:
-- XAMPP: `C:/xampp/htdocs/pawseja/`
-- WAMP: `C:/wamp64/www/pawseja/`
-- Laragon: `C:/laragon/www/pawseja/`
-
-Akses via browser: `http://localhost/pawseja/`
-
----
-
-## 📁 Struktur File
-
-```
-pawseja/
-├── index.php           → Landing page
-├── login.php           → Halaman login
-├── register.php        → Halaman daftar akun
-├── logout.php          → Proses logout
-├── dashboard.php       → Dashboard utama
-├── koneksi.php         → Koneksi database & helper
-├── hewan.php           → Daftar hewan
-├── hewan_tambah.php    → Form tambah hewan
-├── hewan_edit.php      → Form edit hewan
-├── hewan_hapus.php     → Proses hapus hewan
-├── booking.php         → Daftar booking
-├── booking_tambah.php  → Form buat booking
-├── booking_edit.php    → Form edit booking
-├── booking_hapus.php   → Proses hapus booking
-├── reminder.php        → Kelola reminder
-├── riwayat.php         → Riwayat layanan
-├── pawseja_db.sql      → Skema database
-├── assets/
-│   ├── css/style.css   → Stylesheet utama
-│   └── js/script.js    → JavaScript
-└── layout/
-    ├── header.php      → HTML head & opening body
-    ├── navbar.php      → Navigasi atas
-    ├── sidebar.php     → Menu samping
-    └── footer.php      → Footer & closing tags
-```
-
----
-
-## ✨ Fitur
-
-| Fitur | Keterangan |
-|-------|-----------|
-| 🔐 Auth | Register & Login dengan password terenkripsi |
-| 🐾 Hewan | CRUD data hewan (nama, jenis, ras, usia, berat) |
-| 📅 Booking | Buat & kelola jadwal layanan dengan status |
-| 🔔 Reminder | Pengingat vaksin, obat, check-up |
-| 📋 Riwayat | Rekam jejak perawatan dengan filter |
-| 📊 Dashboard | Statistik ringkas & aktivitas terbaru |
-
----
-
-## 🔑 Akun Default (Sample)
-- **Email:** admin@pawseja.com  
-- **Password:** Buat akun baru via halaman Register
-
----
-
-## 🎨 Desain
-- Font: Playfair Display + Nunito
-- Palet warna: Warm cream, amber, teal
-- Responsif untuk mobile & desktop
+   ```
+   http://localhost/PAWSEJA
+   ```
